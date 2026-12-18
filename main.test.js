@@ -47,6 +47,9 @@ describe('requestFor', () => {
         expect(requestFor('control.targetTemperature', 38.4)?.body).to.deep.equal({ targetTemperature: 38 });
         expect(requestFor('control.targetTemperature', 45)).to.equal(null);
         expect(requestFor('control.brightness', 'abc')).to.equal(null);
+        expect(requestFor('control.ambientTemperature', -4.6)?.body).to.deep.equal({ ambientTemperature: -5 });
+        expect(requestFor('control.ambientTemperature', 51)).to.equal(null);
+        expect(requestFor('status.ambientTemperature', 6)).to.equal(null);
     });
 
     it('maintenance buttons and water values', () => {

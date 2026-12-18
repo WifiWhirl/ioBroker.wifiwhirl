@@ -51,6 +51,7 @@ Alle Datenpunkte liegen unter `wifiwhirl.<Instanz>`.
 | `control.lock` | boolean | Tastensperre an der Pumpe |
 | `control.targetTemperature` | number, °C | Zieltemperatur, 20-40 |
 | `control.brightness` | number | Displayhelligkeit, 0-8 |
+| `control.ambientTemperature` | number | Außentemperatur in °C (-20 bis 50), z. B. von deiner Wetterstation. WifiWhirl berechnet damit die Aufheizzeit und Smart Schedule. Ab Firmware 2.1.1; wird nicht angenommen, solange das Modul die Wetterdaten aus der WifiWhirl Cloud holt |
 
 Schalter nehmen `true`/`false` und `1`/`0` an. Ungültige Werte werden ignoriert und als Warnung geloggt.
 

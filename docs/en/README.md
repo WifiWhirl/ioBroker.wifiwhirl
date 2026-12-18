@@ -47,6 +47,7 @@ All states are below `wifiwhirl.<instance>`.
 | `control.lock` | boolean | Button lock on the pump |
 | `control.targetTemperature` | number, °C | Target temperature, 20-40 |
 | `control.brightness` | number | Display brightness, 0-8 |
+| `control.ambientTemperature` | number | Outside temperature in °C (-20 to 50), e.g. from your weather station. WifiWhirl uses it for the heating time and Smart Schedule. Firmware 2.1.1 or newer; not accepted while the module gets the weather data from the WifiWhirl Cloud |
 
 Switches accept `true`/`false` and `1`/`0`. Invalid values are ignored and logged as a warning.
 

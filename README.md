@@ -35,7 +35,7 @@ maintenance, and plan heating with the module's Smart Schedule.
 
 | Channel | Writable | Content |
 | --- | :---: | --- |
-| `control` | ✓ | filter pump, heater, AirJet, HydroJet, power, button lock, target temperature (°C), display brightness (0-8) |
+| `control` | ✓ | filter pump, heater, AirJet, HydroJet, power, button lock, target temperature (°C), display brightness (0-8), outside temperature (°C, firmware 2.1.1+) |
 | `status` | - | water and outside temperature, heating, target reached, ready in (h), pump error code, pump display, power, energy and costs |
 | `maintenance` | - | last chlorine, filter cleaned, filter changed, water changed (date, empty = never) |
 | `maintenance.done` | ✓ | buttons that mark a maintenance task as done now |
@@ -73,6 +73,10 @@ Bestway® and Lay-Z-Spa™ are trademarks of Bestway Inflatables & Material Corp
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+
+* (WifiWhirl) New writable state `control.ambientTemperature`: set the outside temperature, e.g. from a weather station (needs firmware 2.1.1)
+
 ### 0.1.4 (2026-11-22)
 
 * (WifiWhirl) User guide in English and German (`docs/en`, `docs/de`) with screenshots, linked via `common.docs`
